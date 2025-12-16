@@ -1,18 +1,6 @@
 <template>
-  <div class="error">{{ message }}</div>
+  <div class="text-center py-8 text-red-600 font-medium">{{ message }}</div>
 </template>
-
 <script setup>
-defineProps({
-  message: { type: String, required: true }
-})
+defineProps({ message: String })
 </script>
-
-<style scoped>
-.error {
-  color: #d73a49;
-  text-align: center;
-  margin: 2em 0;
-  font-weight: bold;
-}
-</style>
